@@ -1,0 +1,414 @@
+/* 🤖 Estilos para AI Engine - BBB Simulator */
+
+/* Container principal para conteúdo de IA */
+.ai-content {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  max-width: 400px;
+  max-height: 80vh;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  z-index: 1000;
+  color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border: 2px solid #fff;
+  backdrop-filter: blur(10px);
+  display: none;
+  animation: slideInRight 0.5s ease-out;
+}
+
+/* Botão de fechar */
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  cursor: pointer;
+  font-size: 16px;
+  opacity: 0.7;
+  transition: opacity 0.3s ease;
+  z-index: 1001;
+}
+
+.close-btn:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Resumo semanal */
+.resumo-semanal {
+  line-height: 1.6;
+}
+
+.resumo-semanal h2 {
+  color: #FFD700;
+  text-align: center;
+  margin-bottom: 15px;
+  font-size: 1.4em;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+
+.resumo-semanal h3 {
+  color: #FFF;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 1.1em;
+  border-bottom: 2px solid #FFD700;
+  padding-bottom: 5px;
+}
+
+.resumo-semanal p {
+  margin-bottom: 12px;
+  text-align: justify;
+}
+
+.resumo-semanal strong {
+  color: #FFD700;
+  font-weight: bold;
+}
+
+.highlights, .previsoes {
+  margin-top: 20px;
+  background: rgba(255,255,255,0.1);
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #FFD700;
+}
+
+.highlights ul, .previsoes ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+}
+
+.highlights li, .previsoes li {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+  position: relative;
+  padding-left: 25px;
+}
+
+.highlights li:before, .previsoes li:before {
+  content: "▶";
+  position: absolute;
+  left: 0;
+  color: #FFD700;
+  font-weight: bold;
+}
+
+.highlights li:last-child, .previsoes li:last-child {
+  border-bottom: none;
+}
+
+/* Interações entre participantes */
+.interacoes {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+}
+
+.interacao {
+  background: rgba(255,255,255,0.15);
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #FFD700;
+  position: relative;
+}
+
+.interacao:last-child {
+  margin-bottom: 0;
+}
+
+.interacao strong {
+  color: #FFD700;
+  font-size: 1.1em;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.interacao em {
+  color: #FFF;
+  font-style: italic;
+  opacity: 0.8;
+  font-size: 0.9em;
+}
+
+.interacao p {
+  margin: 10px 0;
+  font-size: 1.05em;
+  font-style: italic;
+  color: #FFF;
+  text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.interacao small {
+  color: #FFD700;
+  font-size: 0.85em;
+  opacity: 0.9;
+  display: block;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Perfis dinâmicos */
+.perfil-dinamico {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  color: #333;
+}
+
+.perfil-dinamico h3 {
+  color: #d63384;
+  border-bottom-color: #d63384;
+}
+
+.perfil-dinamico strong {
+  color: #d63384;
+}
+
+.evolucao-item {
+  background: rgba(214, 51, 132, 0.1);
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  border-left: 3px solid #d63384;
+}
+
+/* Dinâmicas surpresa */
+.dinamica-surpresa {
+  background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+  color: #8b4513;
+}
+
+.dinamica-surpresa h2 {
+  color: #ff6b35;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.dinamica-surpresa h3 {
+  color: #ff6b35;
+  border-bottom-color: #ff6b35;
+}
+
+.dinamica-surpresa strong {
+  color: #ff6b35;
+}
+
+.regras-dinamica {
+  background: rgba(255, 107, 53, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  margin: 15px 0;
+  border: 2px dashed #ff6b35;
+}
+
+.regras-dinamica ul {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+.regras-dinamica li {
+  padding: 8px 0;
+  position: relative;
+  padding-left: 25px;
+}
+
+.regras-dinamica li:before {
+  content: "🎯";
+  position: absolute;
+  left: 0;
+}
+
+/* Botão de controle da IA */
+.ai-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  padding: 15px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  font-weight: bold;
+  font-size: 14px;
+  transition: all 0.3s ease;
+  z-index: 1001;
+  min-width: 120px;
+}
+
+.ai-toggle:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 20px rgba(0,0,0,0.4);
+}
+
+.ai-toggle.enabled {
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  animation: pulse 2s infinite;
+}
+
+.ai-toggle.disabled {
+  background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);
+}
+
+@keyframes pulse {
+  0% { box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+  50% { box-shadow: 0 5px 25px rgba(17, 153, 142, 0.5); }
+  100% { box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+}
+
+/* Status da IA */
+.ai-status {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 25px;
+  font-size: 12px;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.ai-status.online {
+  background: rgba(17, 153, 142, 0.9);
+  border-color: #38ef7d;
+}
+
+.ai-status.offline {
+  background: rgba(252, 74, 26, 0.9);
+  border-color: #f7b733;
+}
+
+.ai-status.loading {
+  background: rgba(102, 126, 234, 0.9);
+  border-color: #667eea;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+/* Scrollbar personalizada para conteúdo AI */
+.ai-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.ai-content::-webkit-scrollbar-track {
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+}
+
+.ai-content::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.3);
+  border-radius: 4px;
+}
+
+.ai-content::-webkit-scrollbar-thumb:hover {
+  background: rgba(255,255,255,0.5);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .ai-content {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    max-width: none;
+    max-height: 70vh;
+  }
+  
+  .ai-toggle {
+    bottom: 10px;
+    right: 10px;
+    padding: 12px 16px;
+    font-size: 12px;
+    min-width: 100px;
+  }
+  
+  .ai-status {
+    top: 10px;
+    left: 10px;
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+}
+
+/* Efeitos especiais */
+.ai-content.aparecer {
+  animation: aparecer 0.6s ease-out;
+}
+
+.ai-content.desaparecer {
+  animation: desaparecer 0.4s ease-in;
+}
+
+@keyframes aparecer {
+  0% {
+    transform: scale(0.8) translateX(100%);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.05) translateX(-10px);
+  }
+  100% {
+    transform: scale(1) translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes desaparecer {
+  0% {
+    transform: scale(1) translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(0.8) translateX(100%);
+    opacity: 0;
+  }
+}
+
+/* Indicador de IA processando */
+.ai-processing {
+  text-align: center;
+  padding: 20px;
+  color: #FFD700;
+}
+
+.ai-processing:before {
+  content: "🤖";
+  font-size: 2em;
+  display: block;
+  margin-bottom: 10px;
+  animation: rotate 2s linear infinite;
+}
+
+@keyframes rotate {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.ai-processing:after {
+  content: "Processando com IA...";
+  font-style: italic;
+  opacity: 0.8;
+}

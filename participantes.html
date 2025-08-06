@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Participantes - RodyReality</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/themes.css" />
+    <link rel="stylesheet" href="css/personality-system.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-content">
+        <div class="header-left">
+          <img
+            src="logo.png"
+            alt="Logo RodyReality"
+            class="logo"
+            onerror="this.style.display='none'"
+          />
+          <h1 class="header-title">RodyReality</h1>
+        </div>
+        <button id="btn-tema-escuro" class="btn-tema-escuro">🌙</button>
+      </div>
+      <p class="header-desc">Cadastro de Participantes com IA Personalizada</p>
+    </header>
+
+    <main>
+      <section id="participantes" class="participantes-section">
+        <button id="btn-voltar" class="btn-voltar">⟵ Voltar</button>
+
+        <h2 class="participantes-title">👥 Cadastrar Participantes</h2>
+
+        <!-- Container de Feedback -->
+        <div id="feedback-container"></div>
+
+        <!-- Formulário de Cadastro -->
+        <form id="form-participante" class="participante-form">
+          <div class="form-grid">
+            <!-- Dados Básicos -->
+            <div class="dados-basicos">
+              <h3>📝 Dados Básicos</h3>
+
+              <div class="input-group">
+                <label for="participante-nome">Nome:</label>
+                <input
+                  type="text"
+                  id="participante-nome"
+                  placeholder="Nome do participante"
+                  required
+                  minlength="2"
+                  maxlength="20"
+                />
+                <div class="error-text" id="error-nome"></div>
+              </div>
+
+              <div class="input-group">
+                <label for="participante-avatar"
+                  >Avatar (URL - opcional):</label
+                >
+                <input
+                  type="url"
+                  id="participante-avatar"
+                  placeholder="https://exemplo.com/imagem.jpg"
+                />
+                <div class="error-text" id="error-avatar"></div>
+              </div>
+
+              <div class="input-group">
+                <label for="participante-avatar-file"
+                  >Ou escolha um arquivo:</label
+                >
+                <button
+                  type="button"
+                  id="btn-escolher-arquivo"
+                  class="custom-file-btn"
+                >
+                  📁 Escolher Arquivo
+                </button>
+                <input
+                  type="file"
+                  id="participante-avatar-file"
+                  accept="image/*"
+                  style="display: none"
+                />
+              </div>
+            </div>
+
+            <!-- Características Complexas -->
+            <div class="caracteristicas-section">
+              <h3>🎭 Sistema de Personalidade Avançado</h3>
+              <p class="caracteristicas-desc">
+                Defina o perfil psicológico completo - a IA se adaptará com precisão!
+              </p>
+
+              <!-- 1. Categorias Principais -->
+              <div class="categoria-principal">
+                <h4>🎯 1. Motivação Primária</h4>
+                <div class="checkbox-group">
+                  <label class="checkbox-item">
+                    <input type="checkbox" name="motivacao" value="fama" class="motivacao-checkbox">
+                    <span class="checkmark">🌟</span>
+                    <span class="label-text">Fama e Visibilidade</span>
+                    <small>Busca reconhecimento e ser figura pública</small>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" name="motivacao" value="dinheiro" class="motivacao-checkbox">
+                    <span class="checkmark">💰</span>
+                    <span class="label-text">Dinheiro (Prêmio)</span>
+                    <small>Foco principal no ganho financeiro</small>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" name="motivacao" value="carreira" class="motivacao-checkbox">
+                    <span class="checkmark">🚀</span>
+                    <span class="label-text">Carreira Pós-Reality</span>
+                    <small>Plataforma para impulsionar carreira</small>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" name="motivacao" value="social" class="motivacao-checkbox">
+                    <span class="checkmark">👥</span>
+                    <span class="label-text">Conexão Social</span>
+                    <small>Busca amizades e aceitação</small>
+                  </label>
+                  <label class="checkbox-item">
+                    <input type="checkbox" name="motivacao" value="autoconhecimento" class="motivacao-checkbox">
+                    <span class="checkmark">🧘</span>
+                    <span class="label-text">Autoconhecimento</span>
+                    <small>Se testar e aprender sobre si</small>
+                  </label>
+                </div>
+              </div>
+
+              <div class="categoria-principal">
+                <h4>🎲 2. Estilo de Jogo</h4>
+                <div class="radio-group">
+                  <label class="radio-item">
+                    <input type="radio" name="estilo-jogo" value="estrategista" required>
+                    <span class="radiomark">🧠</span>
+                    <span class="label-text">Estrategista</span>
+                    <small>Planeja movimentos e forma alianças</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="estilo-jogo" value="social" required>
+                    <span class="radiomark">🤝</span>
+                    <span class="label-text">Social</span>
+                    <small>Foca em relações e ser querido</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="estilo-jogo" value="competitivo" required>
+                    <span class="radiomark">🏆</span>
+                    <span class="label-text">Competitivo Puro</span>
+                    <small>Foca em vencer provas</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="estilo-jogo" value="observador" required>
+                    <span class="radiomark">👁️</span>
+                    <span class="label-text">Observador/Planta</span>
+                    <small>Prefere observar e se expor pouco</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="estilo-jogo" value="protagonista" required>
+                    <span class="radiomark">🎭</span>
+                    <span class="label-text">Protagonista Natural</span>
+                    <small>Atrai holofotes e drama naturalmente</small>
+                  </label>
+                </div>
+              </div>
+
+              <div class="categoria-principal">
+                <h4>😊 3. Perfil Emocional</h4>
+                <div class="radio-group">
+                  <label class="radio-item">
+                    <input type="radio" name="perfil-emocional" value="equilibrado" required>
+                    <span class="radiomark">⚖️</span>
+                    <span class="label-text">Equilibrado</span>
+                    <small>Mantém calma sob pressão</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="perfil-emocional" value="volatil" required>
+                    <span class="radiomark">🌪️</span>
+                    <span class="label-text">Volátil</span>
+                    <small>Mudanças rápidas de humor</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="perfil-emocional" value="sensivel" required>
+                    <span class="radiomark">💧</span>
+                    <span class="label-text">Sensível</span>
+                    <small>Chora facilmente, vulnerável</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="perfil-emocional" value="resiliente" required>
+                    <span class="radiomark">🛡️</span>
+                    <span class="label-text">Resiliente</span>
+                    <small>Suporta bem pressão</small>
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="perfil-emocional" value="dramatico" required>
+                    <span class="radiomark">🎪</span>
+                    <span class="label-text">Dramático</span>
+                    <small>Exagera reações, busca atenção</small>
+                  </label>
+                </div>
+              </div>
+
+              <!-- 2. Traços de Personalidade (Escalas 1-5) -->
+              <div class="tracos-personalidade">
+                <h4>📊 4. Traços de Personalidade (1-5)</h4>
+                
+                <div class="traits-container">
+                  <div class="trait-item">
+                    <div class="trait-header">
+                      <label>👥 Sociabilidade:</label>
+                      <span class="trait-value-display" id="sociabilidade-value">3</span>
+                    </div>
+                    <div class="trait-scale">
+                      <span class="scale-label">Introvertido</span>
+                      <div class="scale-numbers">
+                        <span class="scale-num">1</span>
+                        <span class="scale-num">2</span>
+                        <span class="scale-num">3</span>
+                        <span class="scale-num">4</span>
+                        <span class="scale-num">5</span>
+                      </div>
+                      <span class="scale-label">Hiper-Social</span>
+                    </div>
+                    <input type="range" id="sociabilidade" min="1" max="5" value="3" class="personality-slider">
+                  </div>
+
+                  <div class="trait-item">
+                    <div class="trait-header">
+                      <label>🏆 Competitividade:</label>
+                      <span class="trait-value-display" id="competitividade-value">3</span>
+                    </div>
+                    <div class="trait-scale">
+                      <span class="scale-label">Desinteressado</span>
+                      <div class="scale-numbers">
+                        <span class="scale-num">1</span>
+                        <span class="scale-num">2</span>
+                        <span class="scale-num">3</span>
+                        <span class="scale-num">4</span>
+                        <span class="scale-num">5</span>
+                      </div>
+                      <span class="scale-label">Obsessivo</span>
+                    </div>
+                    <input type="range" id="competitividade" min="1" max="5" value="3" class="personality-slider">
+                  </div>
+
+                  <div class="trait-item">
+                    <div class="trait-header">
+                      <label>💪 Resiliência ao Estresse:</label>
+                      <span class="trait-value-display" id="resiliencia-estresse-value">3</span>
+                    </div>
+                    <div class="trait-scale">
+                      <span class="scale-label">Desmorona</span>
+                      <div class="scale-numbers">
+                        <span class="scale-num">1</span>
+                        <span class="scale-num">2</span>
+                        <span class="scale-num">3</span>
+                        <span class="scale-num">4</span>
+                        <span class="scale-num">5</span>
+                      </div>
+                      <span class="scale-label">Inabalável</span>
+                    </div>
+                    <input type="range" id="resiliencia-estresse" min="1" max="5" value="3" class="personality-slider">
+                  </div>
+
+                  <div class="trait-item">
+                    <div class="trait-header">
+                      <label>🌟 Narcisismo:</label>
+                      <span class="trait-value-display" id="narcisismo-value">3</span>
+                    </div>
+                    <div class="trait-scale">
+                      <span class="scale-label">Humilde</span>
+                      <div class="scale-numbers">
+                        <span class="scale-num">1</span>
+                        <span class="scale-num">2</span>
+                        <span class="scale-num">3</span>
+                        <span class="scale-num">4</span>
+                        <span class="scale-num">5</span>
+                      </div>
+                      <span class="scale-label">Extremo</span>
+                    </div>
+                    <input type="range" id="narcisismo" min="1" max="5" value="3" class="personality-slider">
+                  </div>
+
+                  <div class="trait-item">
+                    <div class="trait-header">
+                      <label>🎭 Capacidade de Manipulação:</label>
+                      <span class="trait-value-display" id="manipulacao-value">3</span>
+                    </div>
+                    <div class="trait-scale">
+                      <span class="scale-label">Ingênuo</span>
+                      <div class="scale-numbers">
+                        <span class="scale-num">1</span>
+                        <span class="scale-num">2</span>
+                        <span class="scale-num">3</span>
+                        <span class="scale-num">4</span>
+                        <span class="scale-num">5</span>
+                      </div>
+                      <span class="scale-label">Maquiavélico</span>
+                    </div>
+                    <input type="range" id="manipulacao" min="1" max="5" value="3" class="personality-slider">
+                  </div>
+
+                  <div class="trait-item">
+                    <div class="trait-header">
+                      <label>🤝 Lealdade:</label>
+                      <span class="trait-value-display" id="lealdade-value">3</span>
+                    </div>
+                    <div class="trait-scale">
+                      <span class="scale-label">Trai Fácil</span>
+                      <div class="scale-numbers">
+                        <span class="scale-num">1</span>
+                        <span class="scale-num">2</span>
+                        <span class="scale-num">3</span>
+                        <span class="scale-num">4</span>
+                        <span class="scale-num">5</span>
+                      </div>
+                      <span class="scale-label">Extremamente Leal</span>
+                    </div>
+                    <input type="range" id="lealdade" min="1" max="5" value="3" class="personality-slider">
+                  </div>
+                </div>
+              </div>
+
+              <!-- 3. Tendências Comportamentais -->
+              <div class="tendencias-comportamentais">
+                <h4>🏷️ 5. Tendências Comportamentais</h4>
+                <p class="section-desc">Marque as características específicas que se aplicam:</p>
+                
+                <div class="tags-grid">
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="propenso-brigas">
+                    <span class="tag-label">#PropensoABrigas</span>
+                    <small>Inicia ou se envolve facilmente em discussões</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="chora-facilmente">
+                    <span class="tag-label">#ChoraFacilmente</span>
+                    <small>Alta sensibilidade emocional</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="busca-holofotes">
+                    <span class="tag-label">#BuscaHolofotes</span>
+                    <small>Gosta de ser centro das atenções</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="joga-sujo">
+                    <span class="tag-label">#JogaSujo</span>
+                    <small>Disposto a trapacear para vencer</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="vitimista">
+                    <span class="tag-label">#Vitimista</span>
+                    <small>Se coloca como vítima para obter apoio</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="fofoqueiro">
+                    <span class="tag-label">#Fofoqueiro</span>
+                    <small>Gosta de espalhar informações e intrigas</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="inseguro">
+                    <span class="tag-label">#Inseguro</span>
+                    <small>Busca constante aprovação</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="carismatico">
+                    <span class="tag-label">#Carismático</span>
+                    <small>Atrai pessoas naturalmente</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="observador-silencioso">
+                    <span class="tag-label">#Observador</span>
+                    <small>Analisa antes de agir</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="reage-mal-critica">
+                    <span class="tag-label">#ReageMalACrítica</span>
+                    <small>Não aceita ser criticado</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="se-isola">
+                    <span class="tag-label">#SeIsola</span>
+                    <small>Afasta-se do grupo sob estresse</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="provocador">
+                    <span class="tag-label">#Provocador</span>
+                    <small>Gosta de testar limites dos outros</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="desobediente">
+                    <span class="tag-label">#Desobediente</span>
+                    <small>Quebra regras ou ignora orientações</small>
+                  </label>
+                  <label class="tag-item">
+                    <input type="checkbox" name="tendencias" value="comportamento-inadequado">
+                    <span class="tag-label">#ComportamentoInadequado</span>
+                    <small>Atitudes que fogem às normas sociais</small>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Preview -->
+          <div class="preview-container" id="preview-container">
+            <h4>👁️ Preview do Participante</h4>
+            <div class="preview-content">
+              <div class="preview-avatar">
+                <img
+                  id="avatar-preview"
+                  class="avatar-preview"
+                  alt="Avatar"
+                  style="display: none"
+                />
+                <div id="avatar-placeholder" class="avatar-placeholder">📷</div>
+              </div>
+              <div class="preview-info">
+                <div class="preview-name" id="preview-name">
+                  Nome do participante
+                </div>
+                <div class="preview-stats" id="preview-stats">
+                  <div class="preview-categories">
+                    <div class="preview-category">
+                      <span class="category-label">🎯 Motivação:</span>
+                      <span class="category-value" id="preview-motivacao">Não definida</span>
+                    </div>
+                    <div class="preview-category">
+                      <span class="category-label">🎲 Estilo:</span>
+                      <span class="category-value" id="preview-estilo">Não definido</span>
+                    </div>
+                    <div class="preview-category">
+                      <span class="category-label">😊 Emocional:</span>
+                      <span class="category-value" id="preview-emocional">Não definido</span>
+                    </div>
+                  </div>
+                  <div class="preview-traits">
+                    <div class="trait-row">
+                      <span class="trait-icon">👥</span>
+                      <span class="trait-label">Sociabilidade:</span>
+                      <span class="trait-value" id="preview-sociabilidade">3</span>
+                    </div>
+                    <div class="trait-row">
+                      <span class="trait-icon">🏆</span>
+                      <span class="trait-label">Competitividade:</span>
+                      <span class="trait-value" id="preview-competitividade">3</span>
+                    </div>
+                    <div class="trait-row">
+                      <span class="trait-icon">💪</span>
+                      <span class="trait-label">Resiliência:</span>
+                      <span class="trait-value" id="preview-resiliencia">3</span>
+                    </div>
+                  </div>
+                  <div class="preview-tags" id="preview-tags">
+                    <span class="tags-label">🏷️ Tendências:</span>
+                    <div class="tags-container" id="preview-tags-list">
+                      Nenhuma selecionada
+                    </div>
+                  </div>
+                </div>
+                <div class="preview-details" id="preview-details">
+                  Configure o perfil psicológico acima
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-adicionar">
+            ➕ Adicionar Participante
+          </button>
+        </form>
+
+        <!-- Lista de Participantes -->
+        <div class="participantes-lista-container">
+          <h3>📋 Participantes Cadastrados</h3>
+          <ul id="lista-participantes" class="lista-participantes">
+            <!-- Participantes serão listados aqui dinamicamente -->
+          </ul>
+        </div>
+
+        <!-- Ações -->
+        <div class="participantes-actions">
+          <p class="participantes-info">
+            ⚠️ Adicione pelo menos 3 participantes para continuar
+          </p>
+          <button id="btn-seguir" class="btn-seguir" disabled>
+            🚀 Iniciar Simulação
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 RodyReality. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/colorThemes.js"></script>
+    <script src="js/participantes.js"></script>
+    <script>
+      // Teste de carregamento
+      setTimeout(() => {
+        if (typeof renderParticipantes === "function") {
+          console.log("✅ JavaScript carregado com sucesso!");
+        } else {
+          console.error("❌ Erro: JavaScript não foi carregado corretamente");
+        }
+      }, 100);
+    </script>
+  </body>
+</html>

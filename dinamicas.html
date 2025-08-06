@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dinâmicas - RodyReality Simulador de Reality Show"
+    />
+    <title>Dinâmicas - RodyReality</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/themes.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-content">
+        <div class="header-left">
+          <img
+            src="logo.png"
+            alt="Logo RodyReality"
+            class="logo"
+          />
+          <h1 class="header-title">RodyReality</h1>
+        </div>
+        <button id="btn-tema-escuro" class="btn-tema-escuro">🌙</button>
+      </div>
+      <p class="header-desc">Simulador interativo de reality show com IA</p>
+    </header>
+    <main>
+      <section id="dinamicas" class="dinamicas-section">
+        <button id="btn-voltar" class="btn-voltar">⟵ Voltar</button>
+        <h2 class="dinamicas-title">Configurar Dinâmicas</h2>
+        <form id="form-dinamicas" class="dinamicas-form">
+          <label>
+            Estilo de reality:
+            <select id="estilo-reality">
+              <option value="bbb">BBB</option>
+              <option value="a-fazenda">A Fazenda</option>
+              <option value="survivor">Survivor</option>
+              <option value="personalizado">Personalizado</option>
+            </select>
+          </label>
+          <label>
+            Provas por rodada:
+            <input type="number" id="provas-rodada" min="0" max="5" value="1" />
+          </label>
+          <label>
+            Eliminação por votação:
+            <input type="checkbox" id="eliminacao-votacao" checked />
+          </label>
+          <label>
+            Permitir alianças:
+            <input type="checkbox" id="permitir-aliancas" checked />
+          </label>
+          <button type="submit" id="btn-seguir">Seguir</button>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2025 RodyReality. Todos os direitos reservados.</p>
+    </footer>
+    <script src="js/dinamicas.js"></script>
+  </body>
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rodadas - RodyReality Simulador de Reality Show"
+    />
+    <title>Rodadas - RodyReality</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/themes.css" />
+    <link rel="stylesheet" href="css/aiEngine.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-content">
+        <div class="header-left">
+          <img
+            src="logo.png"
+            alt="Logo RodyReality"
+            class="logo"
+          />
+          <h1 class="header-title">RodyReality</h1>
+        </div>
+        <button id="btn-tema-escuro" class="btn-tema-escuro">🌙</button>
+      </div>
+      <p class="header-desc">Simulador interativo de reality show com IA</p>
+    </header>
+    <main>
+      <section id="rodadas" class="rodadas-section">
+        <button id="btn-voltar" class="btn-voltar">⟵ Voltar</button>
+
+        <h2 class="rodadas-title">🏆 Simulação em Andamento</h2>
+
+        <!-- Container de Feedback -->
+        <div id="feedback-container"></div>
+
+        <div class="rodadas-content">
+          <div class="rodada-info-card">
+            <div class="rodada-header">
+              <h3 id="rodada-atual">Rodada 1</h3>
+              <p id="participantes-restantes" class="participantes-count">0 participantes restantes</p>
+            </div>
+          </div>
+
+          <div class="participantes-ativos-card">
+            <h4>👥 Participantes Ativos</h4>
+            <div id="lista-ativos" class="lista-participantes-rodada">
+              <!-- Participantes ativos serão listados aqui -->
+            </div>
+          </div>
+
+          <div class="rodada-actions-card">
+            <h4>🎮 Ações da Rodada</h4>
+            <div class="actions-grid">
+              <button id="btn-iniciar-prova" class="btn-acao prova">🏃‍♂️ Iniciar Prova</button>
+              <button id="btn-votacao" class="btn-acao votacao" disabled>
+                🗳️ Iniciar Votação
+              </button>
+              <button id="btn-eliminacao" class="btn-acao eliminacao" disabled>
+                👋 Eliminação
+              </button>
+              <button id="btn-proxima-rodada" class="btn-acao proxima" disabled>
+                ➡️ Próxima Rodada
+              </button>
+              <button id="btn-resumo-ia" class="btn-acao ai" onclick="gerarResumoSemanalIA()">
+                🤖 Resumo IA
+              </button>
+            </div>
+          </div>
+
+          <div class="rodada-log-card">
+            <h4>📝 Log da Rodada</h4>
+            <div id="log-eventos" class="eventos-log">
+              <p>🎬 Aguardando início da primeira prova...</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    
+    <!-- 🤖 Elementos da IA -->
+    <button id="ai-toggle" class="ai-toggle disabled" onclick="toggleAI()">
+      🤖 IA: Desativada
+    </button>
+    
+    <div id="ai-status" class="ai-status offline">
+      ⚡ IA Offline
+    </div>
+    
+    <!-- Containers para conteúdo da IA -->
+    <div id="resumo-container" class="ai-content resumo"></div>
+    <div id="interacoes-container" class="ai-content interacoes"></div>
+    <div id="perfil-container" class="ai-content perfil-dinamico"></div>
+    <div id="dinamica-container" class="ai-content dinamica-surpresa"></div>
+    
+    <footer>
+      <p>&copy; 2025 RodyReality. Todos os direitos reservados.</p>
+    </footer>
+    <script src="js/aiEngine.js"></script>
+    <script src="js/rodadas.js"></script>
+  </body>
+</html>

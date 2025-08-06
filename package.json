@@ -1,0 +1,19 @@
+{
+  "name": "bbb-simulator",
+  "version": "1.0.0",
+  "description": "BBB Reality Show Simulator with Advanced AI",
+  "main": "index.html",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "debug": "node debug.js",
+    "test": "node test.js",
+    "lint": "node lint.js"
+  },
+  "keywords": ["bbb", "reality-show", "simulator", "javascript", "ai"],
+  "author": "Rodriguinho",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

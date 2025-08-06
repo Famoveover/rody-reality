@@ -1,0 +1,132 @@
+/* ===================================
+   TEMA ESCURO
+   =================================== */
+.tema-escuro {
+  background: #181a20 !important;
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro .site-header {
+  background: #101116 !important;
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro .header-title {
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro .header-desc {
+  color: #e0e0e0 !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+.tema-escuro .btn-tema-escuro {
+  background: #2a2a32 !important;
+  color: #e0e0e0 !important;
+  border-color: rgba(224, 224, 224, 0.2) !important;
+}
+
+.tema-escuro .btn-tema-escuro:hover {
+  background: #3a3a42 !important;
+  border-color: rgba(224, 224, 224, 0.4) !important;
+}
+
+.tema-escuro footer {
+  background: #101116 !important;
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro main {
+  background: #23232b !important;
+  color: #e0e0e0 !important;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.18) !important;
+}
+
+.tema-escuro section {
+  background: #2a2a32 !important;
+  color: #e0e0e0 !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15) !important;
+}
+
+.tema-escuro .intro h2,
+.tema-escuro .login-title,
+.tema-escuro .participantes-title,
+.tema-escuro .dinamicas-title,
+.tema-escuro label {
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro .intro p {
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro .participante-form,
+.tema-escuro .dinamicas-form,
+.tema-escuro .rodada-info,
+.tema-escuro .participantes-ativos,
+.tema-escuro .rodada-log {
+  background: #2a2a32 !important;
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro .rodada-header h3,
+.tema-escuro .rodada-header p,
+.tema-escuro .participantes-ativos h4,
+.tema-escuro .rodada-log h4 {
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro .participantes-actions {
+  background: #2a2a32 !important;
+}
+
+.tema-escuro .eventos-log {
+  background: #23232b !important;
+  border-color: #444 !important;
+}
+
+.tema-escuro .eventos-log p {
+  color: #e0e0e0 !important;
+}
+
+.tema-escuro input,
+.tema-escuro textarea,
+.tema-escuro select {
+  background: #23232b !important;
+  color: #e0e0e0 !important;
+  border: 2px solid #444 !important;
+}
+
+.tema-escuro input:focus,
+.tema-escuro textarea:focus,
+.tema-escuro select:focus {
+  border-color: #eebbc3 !important;
+}
+
+.tema-escuro .participante-item {
+  background: #2a2a32 !important;
+}
+
+.tema-escuro .avatar-upload-label {
+  color: #e0e0e0 !important;
+}
+
+/* Manter botões com cores originais no tema escuro */
+.tema-escuro button,
+.tema-escuro input[type="submit"],
+.tema-escuro .btn-voltar,
+.tema-escuro .custom-file-btn,
+.tema-escuro .btn-editar,
+.tema-escuro .btn-remover {
+  background: var(--cor-destaque) !important;
+  color: var(--cor-primaria) !important;
+}
+
+.tema-escuro button:hover,
+.tema-escuro input[type="submit"]:hover,
+.tema-escuro .btn-voltar:hover,
+.tema-escuro .custom-file-btn:hover,
+.tema-escuro .btn-editar:hover,
+.tema-escuro .btn-remover:hover {
+  background: var(--cor-destaque-hover) !important;
+}
